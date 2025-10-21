@@ -1,0 +1,162 @@
+/* 
+  Localizable.strings (English)
+  SafeReceipt
+*/
+
+// MARK: - Categories
+"category.electronics" = "Electronics";
+"category.appliances" = "Appliances";
+"category.furniture" = "Furniture";
+"category.clothing" = "Clothing";
+"category.automotive" = "Automotive";
+"category.healthcare" = "Healthcare";
+"category.groceries" = "Groceries";
+"category.entertainment" = "Entertainment";
+"category.travel" = "Travel";
+"category.other" = "Other";
+
+// MARK: - Subscription
+"subscription.free" = "Free";
+"subscription.monthly" = "Premium Monthly";
+"subscription.yearly" = "Premium Yearly";
+
+// MARK: - Onboarding
+"onboarding.welcome.title" = "Welcome to SafeReceipt";
+"onboarding.welcome.subtitle" = "Your digital archive for receipts and warranties";
+"onboarding.feature1.title" = "Organize Everything";
+"onboarding.feature1.description" = "Upload photos or PDFs of receipts and warranties";
+"onboarding.feature2.title" = "Smart Reminders";
+"onboarding.feature2.description" = "Never miss a warranty expiration date";
+"onboarding.feature3.title" = "Cloud Sync";
+"onboarding.feature3.description" = "Access your receipts from any device";
+"onboarding.get_started" = "Get Started";
+
+// MARK: - GDPR
+"gdpr.title" = "Privacy & Data Protection";
+"gdpr.intro" = "We respect your privacy. Your data is encrypted and stored securely.";
+"gdpr.essential.title" = "Essential";
+"gdpr.essential.description" = "Required for app functionality";
+"gdpr.cloud_sync.title" = "Cloud Sync";
+"gdpr.cloud_sync.description" = "Sync your receipts across devices";
+"gdpr.analytics.title" = "Analytics";
+"gdpr.analytics.description" = "Help us improve the app";
+"gdpr.marketing.title" = "Marketing";
+"gdpr.marketing.description" = "Receive promotional offers";
+"gdpr.accept_all" = "Accept All";
+"gdpr.customize" = "Customize";
+"gdpr.reject_optional" = "Reject Optional";
+"gdpr.privacy_policy" = "Privacy Policy";
+"gdpr.terms_of_service" = "Terms of Service";
+
+// MARK: - Authentication
+"auth.sign_in" = "Sign In";
+"auth.sign_up" = "Sign Up";
+"auth.email" = "Email";
+"auth.password" = "Password";
+"auth.sign_in_with_apple" = "Sign in with Apple";
+"auth.forgot_password" = "Forgot Password?";
+"auth.create_account" = "Create Account";
+"auth.already_have_account" = "Already have an account?";
+
+// MARK: - Subscription
+"paywall.title" = "Unlock Premium Features";
+"paywall.feature.unlimited" = "Unlimited receipts";
+"paywall.feature.ocr" = "OCR text recognition";
+"paywall.feature.analytics" = "Advanced analytics";
+"paywall.feature.cloud" = "Cloud backup & sync";
+"paywall.monthly" = "€4.99/month";
+"paywall.yearly" = "€39.99/year";
+"paywall.yearly_save" = "Save 33%";
+"paywall.restore" = "Restore Purchases";
+"paywall.continue" = "Continue";
+
+// MARK: - Dashboard
+"dashboard.title" = "Dashboard";
+"dashboard.total_spending" = "Total Spending";
+"dashboard.this_month" = "This Month";
+"dashboard.warranties_expiring" = "Warranties Expiring";
+"dashboard.recent_receipts" = "Recent Receipts";
+"dashboard.quick_stats" = "Quick Stats";
+
+// MARK: - Receipts
+"receipts.title" = "Receipts";
+"receipts.add" = "Add Receipt";
+"receipts.search" = "Search receipts...";
+"receipts.filter" = "Filter";
+"receipts.sort" = "Sort";
+"receipts.empty" = "No receipts yet";
+"receipts.empty_description" = "Tap + to add your first receipt";
+
+// MARK: - Add Receipt
+"add_receipt.title" = "Add Receipt";
+"add_receipt.take_photo" = "Take Photo";
+"add_receipt.choose_photo" = "Choose from Library";
+"add_receipt.scan_pdf" = "Scan PDF";
+"add_receipt.manual_entry" = "Manual Entry";
+"add_receipt.merchant_name" = "Merchant Name";
+"add_receipt.category" = "Category";
+"add_receipt.amount" = "Amount";
+"add_receipt.date" = "Purchase Date";
+"add_receipt.has_warranty" = "Has Warranty";
+"add_receipt.warranty_duration" = "Warranty Duration (months)";
+"add_receipt.notes" = "Notes";
+"add_receipt.save" = "Save";
+"add_receipt.cancel" = "Cancel";
+
+// MARK: - Warranties
+"warranties.title" = "Warranties";
+"warranties.active" = "Active";
+"warranties.expiring" = "Expiring Soon";
+"warranties.expired" = "Expired";
+"warranties.empty" = "No warranties to track";
+"warranties.days_remaining" = "%d days remaining";
+"warranties.expires_on" = "Expires on %@";
+
+// MARK: - Analytics
+"analytics.title" = "Analytics";
+"analytics.spending_by_category" = "Spending by Category";
+"analytics.monthly_trend" = "Monthly Trend";
+"analytics.top_merchants" = "Top Merchants";
+"analytics.export" = "Export Data";
+
+// MARK: - Settings
+"settings.title" = "Settings";
+"settings.account" = "Account";
+"settings.subscription" = "Subscription";
+"settings.notifications" = "Notifications";
+"settings.language" = "Language";
+"settings.privacy" = "Privacy & Security";
+"settings.cloud_sync" = "Cloud Sync";
+"settings.export_data" = "Export My Data";
+"settings.delete_account" = "Delete Account";
+"settings.logout" = "Logout";
+"settings.version" = "Version";
+
+// MARK: - Errors
+"error.not_found" = "Not found";
+"error.save_failed" = "Save failed";
+"error.invalid_data" = "Invalid data";
+"error.invalid_url" = "Invalid URL";
+"error.invalid_response" = "Invalid response";
+"error.forbidden" = "Access forbidden";
+"error.server_error" = "Server error";
+"error.upload_failed" = "Upload failed";
+"error.decoding" = "Decoding error";
+"error.encryption_failed" = "Encryption failed";
+"error.decryption_failed" = "Decryption failed";
+"error.invalid_key" = "Invalid encryption key";
+"error.network" = "Network error";
+
+// MARK: - Common
+"common.save" = "Save";
+"common.cancel" = "Cancel";
+"common.delete" = "Delete";
+"common.edit" = "Edit";
+"common.done" = "Done";
+"common.confirm" = "Confirm";
+"common.yes" = "Yes";
+"common.no" = "No";
+"common.ok" = "OK";
+"common.loading" = "Loading...";
+"common.syncing" = "Syncing...";
+"common.search" = "Search";

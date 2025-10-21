@@ -1,0 +1,162 @@
+/* 
+  Localizable.strings (Italian)
+  SafeReceipt
+*/
+
+// MARK: - Categories
+"category.electronics" = "Elettronica";
+"category.appliances" = "Elettrodomestici";
+"category.furniture" = "Arredamento";
+"category.clothing" = "Abbigliamento";
+"category.automotive" = "Automotive";
+"category.healthcare" = "Salute";
+"category.groceries" = "Alimentari";
+"category.entertainment" = "Intrattenimento";
+"category.travel" = "Viaggi";
+"category.other" = "Altro";
+
+// MARK: - Subscription
+"subscription.free" = "Gratuito";
+"subscription.monthly" = "Premium Mensile";
+"subscription.yearly" = "Premium Annuale";
+
+// MARK: - Onboarding
+"onboarding.welcome.title" = "Benvenuto in SafeReceipt";
+"onboarding.welcome.subtitle" = "Il tuo archivio digitale per scontrini e garanzie";
+"onboarding.feature1.title" = "Organizza Tutto";
+"onboarding.feature1.description" = "Carica foto o PDF di scontrini e garanzie";
+"onboarding.feature2.title" = "Promemoria Intelligenti";
+"onboarding.feature2.description" = "Non perdere mai una scadenza della garanzia";
+"onboarding.feature3.title" = "Sincronizzazione Cloud";
+"onboarding.feature3.description" = "Accedi ai tuoi scontrini da qualsiasi dispositivo";
+"onboarding.get_started" = "Inizia";
+
+// MARK: - GDPR
+"gdpr.title" = "Privacy e Protezione Dati";
+"gdpr.intro" = "Rispettiamo la tua privacy. I tuoi dati sono criptati e archiviati in modo sicuro.";
+"gdpr.essential.title" = "Essenziali";
+"gdpr.essential.description" = "Necessari per il funzionamento dell'app";
+"gdpr.cloud_sync.title" = "Sincronizzazione Cloud";
+"gdpr.cloud_sync.description" = "Sincronizza i tuoi scontrini su tutti i dispositivi";
+"gdpr.analytics.title" = "Analitiche";
+"gdpr.analytics.description" = "Aiutaci a migliorare l'app";
+"gdpr.marketing.title" = "Marketing";
+"gdpr.marketing.description" = "Ricevi offerte promozionali";
+"gdpr.accept_all" = "Accetta Tutto";
+"gdpr.customize" = "Personalizza";
+"gdpr.reject_optional" = "Rifiuta Opzionali";
+"gdpr.privacy_policy" = "Informativa sulla Privacy";
+"gdpr.terms_of_service" = "Termini di Servizio";
+
+// MARK: - Authentication
+"auth.sign_in" = "Accedi";
+"auth.sign_up" = "Registrati";
+"auth.email" = "Email";
+"auth.password" = "Password";
+"auth.sign_in_with_apple" = "Accedi con Apple";
+"auth.forgot_password" = "Password Dimenticata?";
+"auth.create_account" = "Crea Account";
+"auth.already_have_account" = "Hai già un account?";
+
+// MARK: - Subscription
+"paywall.title" = "Sblocca le Funzionalità Premium";
+"paywall.feature.unlimited" = "Scontrini illimitati";
+"paywall.feature.ocr" = "Riconoscimento testo OCR";
+"paywall.feature.analytics" = "Analitiche avanzate";
+"paywall.feature.cloud" = "Backup e sincronizzazione cloud";
+"paywall.monthly" = "€4,99/mese";
+"paywall.yearly" = "€39,99/anno";
+"paywall.yearly_save" = "Risparmia il 33%";
+"paywall.restore" = "Ripristina Acquisti";
+"paywall.continue" = "Continua";
+
+// MARK: - Dashboard
+"dashboard.title" = "Dashboard";
+"dashboard.total_spending" = "Spesa Totale";
+"dashboard.this_month" = "Questo Mese";
+"dashboard.warranties_expiring" = "Garanzie in Scadenza";
+"dashboard.recent_receipts" = "Scontrini Recenti";
+"dashboard.quick_stats" = "Statistiche Rapide";
+
+// MARK: - Receipts
+"receipts.title" = "Scontrini";
+"receipts.add" = "Aggiungi Scontrino";
+"receipts.search" = "Cerca scontrini...";
+"receipts.filter" = "Filtra";
+"receipts.sort" = "Ordina";
+"receipts.empty" = "Nessuno scontrino";
+"receipts.empty_description" = "Tocca + per aggiungere il tuo primo scontrino";
+
+// MARK: - Add Receipt
+"add_receipt.title" = "Aggiungi Scontrino";
+"add_receipt.take_photo" = "Scatta Foto";
+"add_receipt.choose_photo" = "Scegli dalla Libreria";
+"add_receipt.scan_pdf" = "Scansiona PDF";
+"add_receipt.manual_entry" = "Inserimento Manuale";
+"add_receipt.merchant_name" = "Nome Negozio";
+"add_receipt.category" = "Categoria";
+"add_receipt.amount" = "Importo";
+"add_receipt.date" = "Data Acquisto";
+"add_receipt.has_warranty" = "Ha Garanzia";
+"add_receipt.warranty_duration" = "Durata Garanzia (mesi)";
+"add_receipt.notes" = "Note";
+"add_receipt.save" = "Salva";
+"add_receipt.cancel" = "Annulla";
+
+// MARK: - Warranties
+"warranties.title" = "Garanzie";
+"warranties.active" = "Attive";
+"warranties.expiring" = "In Scadenza";
+"warranties.expired" = "Scadute";
+"warranties.empty" = "Nessuna garanzia da tracciare";
+"warranties.days_remaining" = "%d giorni rimanenti";
+"warranties.expires_on" = "Scade il %@";
+
+// MARK: - Analytics
+"analytics.title" = "Analitiche";
+"analytics.spending_by_category" = "Spese per Categoria";
+"analytics.monthly_trend" = "Andamento Mensile";
+"analytics.top_merchants" = "Negozi Principali";
+"analytics.export" = "Esporta Dati";
+
+// MARK: - Settings
+"settings.title" = "Impostazioni";
+"settings.account" = "Account";
+"settings.subscription" = "Abbonamento";
+"settings.notifications" = "Notifiche";
+"settings.language" = "Lingua";
+"settings.privacy" = "Privacy e Sicurezza";
+"settings.cloud_sync" = "Sincronizzazione Cloud";
+"settings.export_data" = "Esporta i Miei Dati";
+"settings.delete_account" = "Elimina Account";
+"settings.logout" = "Esci";
+"settings.version" = "Versione";
+
+// MARK: - Errors
+"error.not_found" = "Non trovato";
+"error.save_failed" = "Salvataggio fallito";
+"error.invalid_data" = "Dati non validi";
+"error.invalid_url" = "URL non valido";
+"error.invalid_response" = "Risposta non valida";
+"error.forbidden" = "Accesso negato";
+"error.server_error" = "Errore del server";
+"error.upload_failed" = "Caricamento fallito";
+"error.decoding" = "Errore di decodifica";
+"error.encryption_failed" = "Crittografia fallita";
+"error.decryption_failed" = "Decrittografia fallita";
+"error.invalid_key" = "Chiave di crittografia non valida";
+"error.network" = "Errore di rete";
+
+// MARK: - Common
+"common.save" = "Salva";
+"common.cancel" = "Annulla";
+"common.delete" = "Elimina";
+"common.edit" = "Modifica";
+"common.done" = "Fatto";
+"common.confirm" = "Conferma";
+"common.yes" = "Sì";
+"common.no" = "No";
+"common.ok" = "OK";
+"common.loading" = "Caricamento...";
+"common.syncing" = "Sincronizzazione...";
+"common.search" = "Cerca";
